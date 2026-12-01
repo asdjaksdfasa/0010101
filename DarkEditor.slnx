@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DarkEditor.csproj">
+    <Platform Project="x64" />
+  </Project>
+</Solution>
